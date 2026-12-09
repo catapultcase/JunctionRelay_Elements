@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 
+// This script lives inside the plugin folder so a copied plugin packs on its own.
 // Cross-platform pack script for element plugins.
 // Reads the plugin's package.json, stages package.json + dist/index.js,
 // creates a .zip using only Node.js built-ins (no external tools needed).

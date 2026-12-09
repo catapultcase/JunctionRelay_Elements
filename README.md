@@ -221,6 +221,8 @@ npm run build && npm run pack
 
 This produces `<elementName>.zip` containing `package.json` and `dist/index.js` — the only two files the host needs.
 
+`pack.mjs` ships inside the plugin folder, so `npm run pack` works wherever the folder is copied.
+
 Drop the `.zip` file into the elements directory:
 
 | App | Path |
